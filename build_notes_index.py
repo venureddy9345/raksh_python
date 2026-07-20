@@ -1,9 +1,8 @@
 import json
-import os
 from pathlib import Path
 
-ROOT = Path(r"c:\Users\venur\OneDrive\Desktop\Python DCL")
-DATA_DIR = ROOT / "data"
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = Path(__file__).resolve().parent / "data"
 DATA_DIR.mkdir(exist_ok=True)
 
 MONTH_FOLDERS = {
